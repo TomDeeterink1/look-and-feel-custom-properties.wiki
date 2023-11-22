@@ -1,4 +1,4 @@
-## gebruik van variablen in mijn css
+## Gebruik van variablen in mijn css
 Ik heb verschillende kleuren gebruikt bij het maken van de buttons dit heb ik gedaan met css variablen. Hierdoor kan ik over de hele site dezelfde kleuren gebruiken en blijft het consistent.
 
 ### Waarom zou je css variablen moeten gebruiken
