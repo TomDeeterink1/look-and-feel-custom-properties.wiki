@@ -12,5 +12,8 @@ Ik heb verschillende kleuren gebruikt bij het maken van de buttons dit heb ik ge
 ## Structuur in mijn code
 Door gebruik te maken van -- tussen de worden zie je duidelijk welke class het is, ook gebruik ik deze vaste classes in de html hierdoor zijn de buttons altijd hetzelfde gestyled. Wanneer ik dus de code aanpas in de html van primary--button naar secondary--button veranderd de knop dus van stijl, maar niet van vorm.
 
+<img width="361" alt="Schermafbeelding 2023-11-22 om 10 43 02" src="https://github.com/TomDeeterink1/look-and-feel-custom-properties/assets/144009665/912b7499-174e-4f7e-a48d-48077b065c93">
+
+
 
 
